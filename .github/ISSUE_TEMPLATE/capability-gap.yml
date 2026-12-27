@@ -1,0 +1,38 @@
+name: Не хватает возможности
+description: Сценарий, который Нерон пока не может собрать из доступных возможностей.
+title: "[Capability] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Заявка публичная. Опишите задачу на вымышленном примере. Не прикладывайте переписку, данные виджетов,
+        идентификаторы, секреты, логи или снимки экрана. Для уязвимостей используйте закрытый канал безопасности.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Область
+      options: [scenario, widget, mascot, game, background, integration, other]
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Что хочется сделать?
+      placeholder: Во время игры передать мяч второму маскоту на соседнем телефоне.
+    validations:
+      required: true
+  - type: textarea
+    id: missing
+    attributes:
+      label: Какой возможности не хватает?
+      placeholder: Между двумя согласившимися участниками нельзя передать игровой предмет.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Как проверить результат?
+      placeholder: При согласии обоих игроков мяч переходит один раз. После выхода из игры передача невозможна.
+    validations:
+      required: true

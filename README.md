@@ -1,20 +1,32 @@
 # Neron Workshop
 
-Открытая мастерская сценариев для Neron Home. Пресет — временный стол со своим фоном и виджетами. Запуск создаёт копию, а «Хватит» возвращает прежний рабочий стол. Для работы стартовых сценариев подключение к GitHub не требуется.
+**English** · [Русский](translations/ru.md) · [Español](translations/es.md) · [Português (Brasil)](translations/pt-BR.md) · [Français](translations/fr.md) · [Deutsch](translations/de.md) · [简体中文](translations/zh-CN.md) · [日本語](translations/ja.md)
 
-| ID | Сценарий | Что попробовать |
+Turn your Neron Home screen into a basketball court, hunt for stars with your mascot, or set up a workout counter. Each preset opens a temporary copy of a desktop with its own background and widgets. End the scenario and you’re back on your original desktop, just as you left it.
+
+## Try a preset
+
+On a compatible NeronOS phone, open **Home → Menu → Preset library**. The four built-in presets work offline.
+
+| Preset | ID | Try this |
 | --- | --- | --- |
-| `basketball` | Баскетбол | Бросить мяч в корзину или передать его маскоту. |
-| `stargazer` | Охота за звёздами | Нажимать на разные звёзды и играть с Нейрончиком. |
-| `dashboard` | Ночной стол | Посмотреть дату, точное время и заряд телефона. |
-| `training` | Тренировка | Отмечать повторения вместе с маскотом. |
+| Basketball | `basketball` | Take a shot or pass the ball to your mascot. |
+| Star hunt | `stargazer` | Tap different stars and watch their counters change. |
+| Night desk | `dashboard` | Check the date, time and battery level at a glance. |
+| Training partner | `training` | Tap the plus sign after each rep. |
 
-В совместимом клиенте: **Home → меню → Библиотека пресетов**. Чтобы сохранить вариант, откройте библиотеку во время сценария. Личная копия включает текущее состояние, остаётся на телефоне и не попадает в этот репозиторий. Ручная проверка обновлений запрашивает только [catalog.json](catalog.json) из `main` через GitHub API.
+To keep your setup, reopen the library **while the scenario is running** and save a copy. It includes the current widget state and stays on your phone. Choose **End scenario** to return to your desktop. A manual update check fetches only [catalog.json](catalog.json) from `main` via the GitHub API. It never uploads your scene.
 
-## Для авторов и агентов
+## Share a preset
 
-1. Посмотрите [примеры](catalog.json) и [правила вклада](CONTRIBUTING.md). Создайте чистый пример с вымышленными данными, не выгружайте личную сцену.
-2. Проверьте `node --test catalog.test.mjs` (Node.js 22+, без зависимостей) и предложите изменение через pull request. Публикация в каталоге — после проверки и принятия изменений.
-3. Если нужного поведения пока нет, проверьте существующие Issues и выберите **New issue → Не хватает возможности**. [Поля заявки](.github/ISSUE_TEMPLATE/capability-gap.yml). Не публикуйте личные данные, секреты или отчёты об уязвимостях.
+1. Start with an example in [the catalog](catalog.json). Add a new ID under `presets`, bump `revision` and use fictional data rather than exporting a personal scene.
+2. Run `node --test catalog.test.mjs` from the repository root (Node.js 22+, no dependencies). Try each widget, then end the scenario and check that your original desktop is unchanged.
+3. Open a pull request with testing steps, author credits and terms of use. Presets enter the catalog after review and merge. See the [contribution guide](CONTRIBUTING.md) (in Russian).
 
-См. [протокол neron-agent](AGENT.md). Сценарии не получают права агента. Загрузка моделей маскотов, исполняемых виджетов, лицензируемых ресурсов MVSE и автоматическая публикация от имени пользователей не входят в формат 1. Публичность репозитория сама по себе не даёт лицензии на сторонние ресурсы.
+Missing a feature? [Search issues](https://github.com/mvsews/neron-workshop/issues) first, then [request a capability](https://github.com/mvsews/neron-workshop/issues/new?template=capability-gap.yml). The form is in Russian. Describe your goal, what’s missing and how to verify the result. **Issues are public.** Keep personal data, secrets and vulnerability reports out of them.
+
+## Agents and assets
+
+Format 1 supports text widgets, a ball and a hoop. Presets cannot run code or inherit agent permissions. See the [neron-agent protocol](AGENT.md) (in Russian). Publication on users’ behalf is not automatic.
+
+Mascot models, executable widgets and licensed MVSE assets are outside format 1. A public repository does not grant permission to reuse third-party assets.

@@ -1,0 +1,1 @@
+{"title":"Basketball","sky":"aurora","layers":{"ball":{"sport":"ball","x":12,"y":77,"w":17,"h":11,"z":6,"interactions":["hoop","@mascot"]},"hoop":{"sport":"hoop","x":60,"y":5,"w":34,"h":18,"z":3,"interactions":["ball"]}}}

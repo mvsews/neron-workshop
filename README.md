@@ -12,7 +12,7 @@ Turn your Neron Home screen into a basketball court, hunt for stars with your ma
 | [Scenes](scenes/) | Complete layouts that combine widgets and define how they interact |
 | [Mascots](mascots/) | Neron’s profile and examples of how a scene can interact with the active character |
 
-Home reads only the reviewed [catalog](catalog.json). It does not run files from these folders.
+Home reads only the reviewed [catalog](catalog/v2/). It does not run files from these folders.
 
 ## Try a preset
 
@@ -25,11 +25,11 @@ On a compatible NeronOS phone, open **Home → Menu → Preset library**. The fo
 | Night desk | `dashboard` | Check the date, time and battery level at a glance. |
 | Training partner | `training` | Tap the plus sign after each rep. |
 
-To keep your setup, reopen the library **while the scenario is running** and save a copy. It includes the current widget state and stays on your phone. Choose **End scenario** to return to your desktop. A manual update check fetches only [catalog.json](catalog.json) from `main` via the GitHub API. It never uploads your scene.
+To keep your setup, reopen the library **while the scenario is running** and save a copy. It includes the current widget state and stays on your phone. Choose **End scenario** to return to your desktop. Updates read the [index and pages](catalog/v2/) from one commit on `main`. Your scene is never uploaded.
 
 ## Share a preset
 
-1. Start with an example in [the catalog](catalog.json). Add a new ID under `presets`, bump `revision` and use fictional data rather than exporting a personal scene.
+1. Copy an example from [presets](presets/) to `presets/<id>.json` with fictional data. Run `node catalog-v2.mjs`.
 2. Run `node --test catalog.test.mjs` from the repository root (Node.js 22+, no dependencies). Try each widget, then end the scenario and check that your original desktop is unchanged.
 3. Open a pull request with testing steps, author credits and terms of use. Presets enter the catalog after review and merge. See the [contribution guide](CONTRIBUTING.md).
 
@@ -37,6 +37,6 @@ Missing a feature? [Search issues](https://github.com/mvsews/neron-workshop/issu
 
 ## Agents and assets
 
-Format 1 supports text widgets, a ball and a hoop. Presets cannot run code or inherit agent permissions. See the [neron-agent protocol](AGENT.md). Publication on users’ behalf is not automatic.
+Format 2 supports text widgets, a ball and a hoop. Presets cannot run code or inherit agent permissions. See the [neron-agent protocol](AGENT.md). Publication on users’ behalf is not automatic.
 
-Mascot models, executable widgets and licensed MVSE assets are outside format 1. A public repository does not grant permission to reuse third-party assets.
+Mascot models, executable widgets and licensed MVSE assets are outside format 2. A public repository does not grant permission to reuse third-party assets.

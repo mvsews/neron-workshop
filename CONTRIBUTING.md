@@ -1,13 +1,41 @@
-# Как предложить пресет
+# Contribute a Home preset
 
-Добавьте в `catalog.json` новый ключ в `presets` и увеличьте `revision` относительно основной ветки. Сохраните прежние ID. Опишите в PR, что делает сценарий, как его проверить, кто автор и на каких условиях разрешено использовать материалы. Не присылайте чужие ресурсы без прав на распространение, реальные заметки, историю чатов, ключи, логи, пользовательские профили или снимки экрана с личными данными.
+**English** · [Русский](translations/CONTRIBUTING.ru.md) · [Neron Workshop](README.md)
 
-## Формат 1
+Start with a preset in [catalog.json](catalog.json). Add a new key under `presets`, keep existing IDs intact and increase `revision` above the value on `main`. If a published preset needs a fix, correct it and increase `revision` again. Never roll the number back.
 
-- Файл UTF-8 до 32 КиБ, `format: 1`, `revision` от 1 до 999999999. До 16 пресетов. ID: латинская строчная буква, затем до 23 строчных букв, цифр и подчёркиваний. Префикс `local_` зарезервирован.
-- Пресет: `title` до 40 знаков, `sky` из `twilight`, `night`, `rose`, `aurora`, объект `layers` из 1–12 виджетов. Идентификаторы слоёв и полей начинаются с латинской буквы, далее буквы, цифры, дефис или подчёркивание, всего до 32 знаков. Не используйте `constructor` и `prototype`.
-- Слой: `text` до 500 знаков или `sport` (`ball` или `hoop`, каждый не более одного раза). Размер и положение в целых процентах безопасной зоны: `x`, `y`, `w` ≥ 8, `h` ≥ 5 (минимумы относятся к ширине и высоте). Начало координат слева сверху, за пределы 100% не выходить. По умолчанию 0, 0, 60, 16. `z` от −100 до 100.
-- Текст поддерживает `{поле}`. `sources` связывает до восьми полей с `time`, `clock`, `date`, `battery`, `charging`, `online`, `weatherC`. Значения подставляет телефон. Состояние — только `{"stars":0}`. Действия `none` и `play`. `interactions` — до 12 ссылок на другие слои этой сцены или `@mascot`.
-- Никаких скриптов, HTML, ссылок для запуска, системных диалогов, инструкций для модели или обращений к устройствам. Проверка формата не заменяет проверку человеком. При проблеме с опубликованной версией исправьте данные и увеличьте ревизию, не откатывайте номер.
+Use fictional data. Do not submit personal notes, chat history, credentials, logs, user profiles, screenshots containing personal information or assets you do not have permission to distribute.
 
-Запустите `node --test catalog.test.mjs`. Для ручной проверки откройте копию сценария, проверьте каждый элемент и завершите сценарий. Постоянный стол не должен измениться.
+## Format 1
+
+The catalog is a UTF-8 JSON file of at most 32 KiB. Set `format` to `1` and `revision` to an integer from 1 to 999999999. The catalog holds 1–16 presets.
+
+- **Preset IDs:** Start with a lowercase ASCII letter. Use up to 23 more lowercase ASCII letters, digits or underscores. The `local_` prefix is reserved for personal copies.
+- **Preset fields:** Provide a nonblank `title` of up to 40 characters, a `sky` (`twilight`, `night`, `rose` or `aurora`) and a `layers` object with 1–12 widgets.
+- **Layer IDs and field names:** Start with an ASCII letter, then use ASCII letters, digits, hyphens or underscores, up to 32 characters in total. Do not use `constructor` or `prototype` as identifiers.
+
+### Layers
+
+Each layer has either `text` (up to 500 characters, not blank) or `sport` (`ball` or `hoop`), never both. Each preset can have at most one ball and one hoop.
+
+| Field | Default | Rule |
+| --- | --- | --- |
+| `x`, `y` | `0`, `0` | Nonnegative offsets from the top-left corner of the safe area. |
+| `w`, `h` | `60`, `16` | Width ≥ 8 and height ≥ 5. Keep `x + w` and `y + h` at or below 100. |
+| `z` | `0` | Stacking order from −100 to 100. |
+
+Use whole percentages of the safe area for position and size. Use an integer for `z`.
+
+- **Live text:** In `text`, write a placeholder such as `{level}` and set `sources` to `{"level":"battery"}`. The phone supplies the value. Map up to eight fields to `time`, `clock`, `date`, `battery`, `charging`, `online` or `weatherC`.
+- **State and actions:** The only allowed initial `state` is `{"stars":0}`. Do not reuse a state field as a source. Supported `action` values are `none` and `play`.
+- **Interactions:** `interactions` may list up to 12 targets. Each must be another layer in the same scene or `@mascot`.
+
+Do not include scripts, HTML, launch links, system dialogs, instructions for a model or requests to control devices.
+
+## Test and submit
+
+1. From the repository root, run `node --test catalog.test.mjs` with Node.js 22 or later. No dependencies are required.
+2. Open a copy of the scenario on a compatible phone. Try every widget, end the scenario and check that the original desktop is unchanged. Report any checks you could not run.
+3. Open a pull request describing the scenario, how to test it, who created it and the terms for using the materials. Automated validation does not replace human review.
+
+If the format cannot express your idea, [search existing issues](https://github.com/mvsews/neron-workshop/issues) before [requesting a capability](https://github.com/mvsews/neron-workshop/issues/new?template=capability-gap.yml). Use a fictional example. Do not report security vulnerabilities in public issues.

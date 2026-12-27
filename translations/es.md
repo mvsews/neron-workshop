@@ -21,12 +21,12 @@ Para conservar tu configuración, vuelve a la biblioteca **mientras el escenario
 
 1. Parte de un ejemplo del [catálogo](../catalog.json). Añade un ID nuevo a `presets`, incrementa `revision` y usa datos ficticios en lugar de exportar una escena personal.
 2. Ejecuta `node --test catalog.test.mjs` desde la raíz del repositorio (Node.js 22 o posterior, sin dependencias). Prueba cada widget, termina el escenario y comprueba que tu escritorio original no haya cambiado.
-3. Abre un pull request con los pasos de prueba, los créditos y las condiciones de uso. El preajuste se incorpora al catálogo una vez revisados e integrados los cambios. Consulta la [guía de contribución](../CONTRIBUTING.md) (en ruso).
+3. Abre un pull request con los pasos de prueba, los créditos y las condiciones de uso. El preajuste se incorpora al catálogo una vez revisados e integrados los cambios. Consulta la [guía de contribución](../CONTRIBUTING.md) (en inglés).
 
-¿Te falta alguna función? [Busca solicitudes similares](https://github.com/mvsews/neron-workshop/issues) antes de [enviar una nueva](https://github.com/mvsews/neron-workshop/issues/new?template=capability-gap.yml). El formulario está en ruso. Describe tu objetivo, qué te falta y cómo comprobar el resultado. **Las solicitudes son públicas.** No incluyas datos personales, secretos ni informes de vulnerabilidades.
+¿Te falta alguna función? [Busca solicitudes similares](https://github.com/mvsews/neron-workshop/issues) antes de [enviar una nueva](https://github.com/mvsews/neron-workshop/issues/new?template=capability-gap.yml). El formulario está en inglés. Describe tu objetivo, qué te falta y cómo comprobar el resultado. **Las solicitudes son públicas.** No incluyas datos personales, secretos ni informes de vulnerabilidades.
 
 ## Agentes y recursos
 
-El formato 1 admite widgets de texto, un balón y una canasta. Los preajustes no ejecutan código ni heredan permisos del agente. Consulta el [protocolo de neron-agent](../AGENT.md) (en ruso). La publicación en nombre de los usuarios no es automática.
+El formato 1 admite widgets de texto, un balón y una canasta. Los preajustes no ejecutan código ni heredan permisos del agente. Consulta el [protocolo de neron-agent](../AGENT.md) (en inglés). La publicación en nombre de los usuarios no es automática.
 
 El formato 1 no incluye modelos de mascotas, widgets ejecutables ni recursos de MVSE sujetos a licencia. Que el repositorio sea público no otorga permiso para reutilizar recursos de terceros.

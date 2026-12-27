@@ -31,7 +31,7 @@ function prepare(input) {
   const title = `[Capability] ${values.title}`;
   const key = createHash('sha256').update(`${input.area}:${values.missing.toLowerCase()}`).digest('hex').slice(0, 24);
   const marker = `neron-gap-${key}`;
-  const body = `### Область\n\n${input.area}\n\n### Задача\n\n${values.goal}\n\n### Не хватает\n\n${values.missing}\n\n### Проверка\n\n${values.acceptance}\n\n${marker}`;
+  const body = `### Area\n\n${input.area}\n\n### Goal\n\n${values.goal}\n\n### Missing capability\n\n${values.missing}\n\n### How to verify\n\n${values.acceptance}\n\n${marker}`;
   return Object.freeze({ title, body, marker });
 }
 

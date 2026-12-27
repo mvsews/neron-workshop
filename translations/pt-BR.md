@@ -4,6 +4,8 @@
 
 Transforme o Neron Home em uma quadra de basquete, procure estrelas com seu mascote ou conte as repetições do treino. Cada predefinição abre uma cópia temporária de uma área de trabalho com papel de parede e widgets próprios. Ao encerrar o cenário, você volta à sua tela inicial do jeito que a deixou.
 
+[Widgets](../widgets/) · [Cenas](../scenes/) · [Mascotes](../mascots/)
+
 ## Experimente uma predefinição
 
 Em um celular compatível com o NeronOS, abra **Home → Menu → Preset library**. As quatro predefinições incluídas funcionam sem internet.

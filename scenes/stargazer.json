@@ -1,0 +1,9 @@
+{
+  "title": "Star hunt",
+  "sky": "night",
+  "layers": {
+    "blue": {"widget":"star_blue","x":6,"y":8,"w":32,"h":11},
+    "gold": {"widget":"star_gold","x":63,"y":25,"w":31,"h":11},
+    "nova": {"widget":"star_nova","x":32,"y":79,"w":36,"h":12}
+  }
+}

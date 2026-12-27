@@ -4,6 +4,8 @@
 
 Verwandle Neron Home in ein Basketballfeld, geh mit deinem Maskottchen auf Sternenjagd oder zähle beim Training deine Wiederholungen. Jede Vorlage öffnet eine temporäre Kopie einer Startseite mit eigenem Hintergrund und eigenen Widgets. Wenn du das Szenario beendest, findest du deine ursprüngliche Startseite unverändert vor.
 
+[Widgets](../widgets/) · [Szenen](../scenes/) · [Maskottchen](../mascots/)
+
 ## Vorlage ausprobieren
 
 Öffne auf einem kompatiblen Smartphone mit NeronOS **Home → Menü → Preset library**. Alle vier mitgelieferten Vorlagen funktionieren offline.

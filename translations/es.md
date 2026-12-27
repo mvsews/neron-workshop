@@ -4,6 +4,8 @@
 
 Convierte Neron Home en una cancha de baloncesto, busca estrellas con tu mascota o cuenta las repeticiones de tu entrenamiento. Cada preajuste abre una copia temporal de un escritorio con su propio fondo y sus widgets. Al terminar el escenario, vuelves a tu escritorio tal y como lo dejaste.
 
+[Widgets](../widgets/) · [Escenas](../scenes/) · [Mascotas](../mascots/)
+
 ## Prueba un preajuste
 
 En un teléfono compatible con NeronOS, abre **Home → Menú → Preset library**. Los cuatro preajustes incluidos funcionan sin conexión.

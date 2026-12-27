@@ -1,0 +1,6 @@
+{
+  "name": "Neron",
+  "source": "built-in",
+  "target": "@mascot",
+  "examples": ["basketball"]
+}

@@ -6,6 +6,10 @@ Start with a preset in [catalog.json](catalog.json). Add a new key under `preset
 
 Use fictional data. Do not submit personal notes, chat history, credentials, logs, user profiles, screenshots containing personal information or assets you do not have permission to distribute.
 
+## Where files belong
+
+Put reusable layer templates in [widgets](widgets/), example layouts in [scenes](scenes/) and built-in character descriptions in [mascots](mascots/). Use plain JSON. A scene references templates by ID; the phone catalog must contain the expanded layers, **not** references. The tests compare every example against its catalog entry. New catalog-only proposals remain valid while reviewers decide which examples to feature.
+
 ## Format 1
 
 The catalog is a UTF-8 JSON file of at most 32 KiB. Set `format` to `1` and `revision` to an integer from 1 to 999999999. The catalog holds 1–16 presets.

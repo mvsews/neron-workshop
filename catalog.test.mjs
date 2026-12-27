@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { lstatSync, readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 
 const raw = readFileSync(new URL('./catalog.json', import.meta.url), 'utf8');
@@ -68,10 +68,63 @@ test('the public catalog fits the Home format', () => {
   validate(JSON.parse(raw));
 });
 
-test('reject code, saved progress and references outside the scene', () => {
-  for (const layer of [{ html: 'code' }, { text: 'score', state: { stars: 1 } }, { text: 'ball', interactions: ['other'] }]) {
+test('reject code, device actions, saved progress and references outside the scene', () => {
+  for (const layer of [{ html: 'code' }, { text: 'score', state: { stars: 1 } }, { text: 'ball', interactions: ['other'] },
+    { text: 'note', note: 'personal' }, { text: 'open', action: 'launch' }, { text: 'open', url: 'https://example.org' },
+    { text: 'status', sources: { status: 'remote' } }, { text: 'device', provider: 'private' }, { widget: 'clock' }]) {
     const catalog = JSON.parse(raw);
     Object.values(catalog.presets)[0].layers = { demo: layer };
     assert.throws(() => validate(catalog));
+  }
+});
+
+function collection(folder) {
+  const directory = new URL(`./${folder}/`, import.meta.url);
+  assert.ok(lstatSync(directory).isDirectory());
+  const records = new Map();
+  for (const file of readdirSync(directory, { withFileTypes: true })) {
+    assert.ok(file.isFile(), file.name);
+    if (file.name === 'README.md') continue;
+    assert.match(file.name, /^[a-z][a-z0-9_]{0,23}\.json$/);
+    const source = readFileSync(new URL(file.name, directory));
+    assert.ok(source.length <= 32768);
+    records.set(file.name.slice(0, -5), JSON.parse(source.toString('utf8')));
+  }
+  assert.ok(records.size > 0);
+  return records;
+}
+
+test('curated scenes expand to the same layers Home receives, without loading external resources', () => {
+  const { presets } = JSON.parse(raw);
+  const widgets = collection('widgets');
+  const used = new Set();
+  for (const [id, scene] of collection('scenes')) {
+    assert.ok(Object.hasOwn(presets, id), id);
+    for (const [key, placement] of entries(scene.layers, 1, 12)) {
+      const { widget, ...layout } = placement;
+      assert.ok(widgets.has(widget), `${id}.${key}`);
+      used.add(widget);
+      for (const field of Object.keys(layout)) assert.ok(['x', 'y', 'w', 'h', 'z', 'interactions'].includes(field));
+      const template = widgets.get(widget);
+      for (const field of Object.keys(template)) assert.ok(['text', 'sport', 'action', 'state', 'sources'].includes(field));
+      scene.layers[key] = { ...template, ...layout };
+    }
+    assert.deepEqual(scene, presets[id], id);
+  }
+  assert.deepEqual(used, new Set(widgets.keys()));
+});
+
+test('mascot profiles only document built-in characters and existing interactions', () => {
+  const scenes = collection('scenes');
+  for (const profile of collection('mascots').values()) {
+    assert.deepEqual(Object.keys(profile).sort(), ['examples', 'name', 'source', 'target']);
+    assert.ok(typeof profile.name === 'string' && profile.name.trim() && profile.name.length <= 40);
+    assert.equal(profile.source, 'built-in');
+    assert.equal(profile.target, '@mascot');
+    assert.ok(Array.isArray(profile.examples) && profile.examples.length > 0);
+    for (const id of profile.examples) {
+      assert.ok(scenes.has(id));
+      assert.ok(Object.values(scenes.get(id).layers).some(layer => layer.interactions?.includes(profile.target)));
+    }
   }
 });

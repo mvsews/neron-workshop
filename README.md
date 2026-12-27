@@ -4,6 +4,16 @@
 
 Turn your Neron Home screen into a basketball court, hunt for stars with your mascot, or set up a workout counter. Each preset opens a temporary copy of a desktop with its own background and widgets. End the scenario and you’re back on your original desktop, just as you left it.
 
+## Browse the Workshop
+
+| Collection | What you’ll find |
+| --- | --- |
+| [Widgets](widgets/) | Reusable clocks, counters, indicators and basketball equipment |
+| [Scenes](scenes/) | Complete layouts that combine widgets and define how they interact |
+| [Mascots](mascots/) | Neron’s profile and examples of how a scene can interact with the active character |
+
+Home reads only the reviewed [catalog](catalog.json). It does not run files from these folders.
+
 ## Try a preset
 
 On a compatible NeronOS phone, open **Home → Menu → Preset library**. The four built-in presets work offline.

@@ -1,0 +1,8 @@
+{
+  "title": "Training partner",
+  "sky": "rose",
+  "layers": {
+    "timer": {"widget":"clock","x":23,"y":6,"w":54,"h":10},
+    "reps": {"widget":"reps","x":18,"y":76,"w":64,"h":14}
+  }
+}

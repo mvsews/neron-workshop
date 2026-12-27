@@ -4,6 +4,8 @@
 
 Transformez Neron Home en terrain de basket, partez à la chasse aux étoiles avec votre mascotte ou comptez les répétitions de vos exercices. Chaque préréglage ouvre une copie temporaire d’un bureau avec son propre fond d’écran et ses widgets. Une fois le scénario terminé, vous retrouvez votre bureau tel que vous l’aviez laissé.
 
+[Widgets](../widgets/) · [Scènes](../scenes/) · [Mascottes](../mascots/)
+
 ## Essayer un préréglage
 
 Sur un téléphone compatible avec NeronOS, ouvrez **Home → Menu → Preset library**. Les quatre préréglages fournis fonctionnent hors ligne.

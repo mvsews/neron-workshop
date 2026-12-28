@@ -1,0 +1,1 @@
+{"title":"Star challenge · counter + counter","sky":"twilight","layers":{"tile0":{"text":"★ {stars}","action":"play","state":{"stars":0},"x":20,"y":6,"w":60,"h":11},"tile1":{"text":"★ {stars}","action":"play","state":{"stars":0},"x":20,"y":20,"w":60,"h":11}}}

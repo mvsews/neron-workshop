@@ -1,0 +1,1 @@
+{"title":"Training partner","sky":"rose","layers":{"timer":{"text":"{now}","sources":{"now":"clock"},"x":23,"y":6,"w":54,"h":10},"reps":{"text":"＋  {stars}","action":"play","state":{"stars":0},"x":18,"y":76,"w":64,"h":14}}}

@@ -1,0 +1,1 @@
+{"title":"Star hunt","sky":"night","layers":{"blue":{"text":"✧  {stars}","action":"play","state":{"stars":0},"x":6,"y":8,"w":32,"h":11},"gold":{"text":"✦  {stars}","action":"play","state":{"stars":0},"x":63,"y":25,"w":31,"h":11},"nova":{"text":"✵  {stars}","action":"play","state":{"stars":0},"x":32,"y":79,"w":36,"h":12}}}

@@ -17,11 +17,11 @@ Verwandle Neron Home in ein Basketballfeld, geh mit deinem Maskottchen auf Stern
 | Nachtansicht | `dashboard` | Behalte Datum, Uhrzeit und Akkustand im Blick. |
 | Trainingspartner | `training` | Tippe nach jeder Wiederholung auf das Pluszeichen. |
 
-Möchtest du deine Einstellungen behalten, öffne die Bibliothek **während des laufenden Szenarios** erneut und speichere eine Kopie. Sie enthält den aktuellen Zustand der Widgets und bleibt auf deinem Smartphone. Mit **End scenario** kehrst du zu deiner Startseite zurück. Bei der manuellen Suche nach Updates ruft dein Smartphone über die GitHub-API nur [catalog.json](../catalog.json) aus dem Branch `main` ab. Deine Szene wird nicht hochgeladen.
+Möchtest du deine Einstellungen behalten, öffne die Bibliothek **während des laufenden Szenarios** erneut und speichere eine Kopie. Sie enthält den aktuellen Zustand der Widgets und bleibt auf deinem Smartphone. Mit **End scenario** kehrst du zu deiner Startseite zurück. Home liest [Index und Seiten](../catalog/v2/) aus demselben Commit auf `main`. Deine Szene wird nicht hochgeladen.
 
 ## Vorlage teilen
 
-1. Nutze ein Beispiel aus dem [Katalog](../catalog.json) als Ausgangspunkt. Füge unter `presets` eine neue ID hinzu, erhöhe `revision` und verwende fiktive Daten, statt deine persönliche Szene zu exportieren.
+1. Kopiere ein [Beispiel](../presets/) nach `presets/<id>.json`. Nutze fiktive Daten und führe `node catalog-v2.mjs` aus.
 2. Führe `node --test catalog.test.mjs` im Stammverzeichnis des Repositorys aus (Node.js ab Version 22, keine Abhängigkeiten). Teste jedes Widget, beende das Szenario und prüfe, ob deine ursprüngliche Startseite unverändert ist.
 3. Erstelle einen Pull Request mit Testschritten, Angaben zur Urheberschaft und Nutzungsbedingungen. Nach Prüfung und Zusammenführung der Änderungen erscheint die Vorlage im Katalog. Siehe [Leitfaden für Beiträge](../CONTRIBUTING.md) (auf Englisch).
 
@@ -29,6 +29,6 @@ Dir fehlt eine Funktion? [Durchsuche die vorhandenen Issues](https://github.com/
 
 ## Agenten und Inhalte
 
-Format 1 unterstützt Text-Widgets, einen Ball und einen Korb. Vorlagen können keinen Code ausführen und übernehmen keine Berechtigungen des Agenten. Siehe [neron-agent-Protokoll](../AGENT.md) (auf Englisch). Eine automatische Veröffentlichung im Namen der Nutzer ist nicht aktiviert.
+Format 2 unterstützt Text-Widgets, einen Ball und einen Korb. Vorlagen können keinen Code ausführen und übernehmen keine Berechtigungen des Agenten. Siehe [neron-agent-Protokoll](../AGENT.md) (auf Englisch). Eine automatische Veröffentlichung im Namen der Nutzer ist nicht aktiviert.
 
-Maskottchenmodelle, ausführbare Widgets und lizenzierte MVSE-Inhalte gehören nicht zu Format 1. Ein öffentliches Repository erteilt keine Erlaubnis zur Weiterverwendung fremder Inhalte.
+Maskottchenmodelle, ausführbare Widgets und lizenzierte MVSE-Inhalte gehören nicht zu Format 2. Ein öffentliches Repository erteilt keine Erlaubnis zur Weiterverwendung fremder Inhalte.

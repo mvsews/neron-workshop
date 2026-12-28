@@ -2,7 +2,7 @@
 
 **English** · [Русский](translations/CONTRIBUTING.ru.md) · [Neron Workshop](README.md)
 
-Start with a preset in [catalog.json](catalog.json). Add a new key under `presets`, keep existing IDs intact and increase `revision` above the value on `main`. If a published preset needs a fix, correct it and increase `revision` again. Never roll the number back.
+Copy an example from [presets](presets/) into `presets/<id>.json`. Keep published IDs intact. Run `node catalog-v2.mjs` once after editing the sources. Include the generated [index and pages](catalog/v2/) in the same PR. Leave `catalog.json` unchanged for older phones. If another submission lands first, regenerate from the updated `main` with your source changes, not your old generated pages.
 
 Use fictional data. Do not submit personal notes, chat history, credentials, logs, user profiles, screenshots containing personal information or assets you do not have permission to distribute.
 
@@ -10,9 +10,9 @@ Use fictional data. Do not submit personal notes, chat history, credentials, log
 
 Put reusable layer templates in [widgets](widgets/), example layouts in [scenes](scenes/) and built-in character descriptions in [mascots](mascots/). Use plain JSON. A scene references templates by ID; the phone catalog must contain the expanded layers, **not** references. The tests compare every example against its catalog entry. New catalog-only proposals remain valid while reviewers decide which examples to feature.
 
-## Format 1
+## Catalog v2
 
-The catalog is a UTF-8 JSON file of at most 32 KiB. Set `format` to `1` and `revision` to an integer from 1 to 999999999. The catalog holds 1–16 presets.
+Each source contains a single expanded preset (up to 3900 UTF-8 bytes when compact). The generator preserves published order, appends new IDs, increments `revision` and writes up to eight presets per page (32 KiB). Home reads the index and requested pages from one commit. The total is no longer limited to one page.
 
 - **Preset IDs:** Start with a lowercase ASCII letter. Use up to 23 more lowercase ASCII letters, digits or underscores. The `local_` prefix is reserved for personal copies.
 - **Preset fields:** Provide a nonblank `title` of up to 40 characters, a `sky` (`twilight`, `night`, `rose` or `aurora`) and a `layers` object with 1–12 widgets.

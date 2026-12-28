@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { lstatSync, readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
+import { buildPages, loadLibrary } from './catalog-v2.mjs';
 
 const raw = readFileSync(new URL('./catalog.json', import.meta.url), 'utf8');
 const fields = ['text', 'sport', 'x', 'y', 'w', 'h', 'z', 'action', 'sources', 'state', 'interactions'];
@@ -63,9 +64,26 @@ function validate(catalog) {
   }
 }
 
-test('the public catalog fits the Home format', () => {
+test('the frozen format 1 catalog fits legacy Home', () => {
   assert.ok(Buffer.byteLength(raw) <= 32768);
   validate(JSON.parse(raw));
+});
+
+test('v2 pages exactly match individual presets, including the legacy IDs', () => {
+  const { index, pages, entries } = loadLibrary();
+  assert.deepEqual({ index, pages }, buildPages(entries, index.revision));
+  for (const page of pages) validate({ format: 1, revision: index.revision, presets: page.presets });
+  const library = new Map(entries);
+  for (const id of Object.keys(JSON.parse(raw).presets)) assert.ok(library.has(id));
+});
+
+test('more than sixteen presets span independently bounded pages', () => {
+  const entries = Array.from({ length: 41 }, (_, position) => [`game_${position}`, JSON.parse(raw).presets.training]);
+  const { index, pages } = buildPages(entries, 12);
+  assert.equal(index.count, 41);
+  assert.equal(pages.length, 6);
+  assert.deepEqual(pages.flatMap(page => Object.entries(page.presets)), entries);
+  assert.throws(() => buildPages([...entries, entries[0]], 13));
 });
 
 test('reject code, device actions, saved progress and references outside the scene', () => {
@@ -95,7 +113,7 @@ function collection(folder) {
 }
 
 test('curated scenes expand to the same layers Home receives, without loading external resources', () => {
-  const { presets } = JSON.parse(raw);
+  const presets = Object.fromEntries(loadLibrary().entries);
   const widgets = collection('widgets');
   const used = new Set();
   for (const [id, scene] of collection('scenes')) {

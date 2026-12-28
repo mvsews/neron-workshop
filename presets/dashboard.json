@@ -1,0 +1,1 @@
+{"title":"Night desk","sky":"night","layers":{"calendar":{"text":"{date}","sources":{"date":"date"},"x":20,"y":7,"w":60,"h":10},"time":{"text":"{now}","sources":{"now":"clock"},"x":5,"y":78,"w":48,"h":12},"charge":{"text":"⚡ {level}%","sources":{"level":"battery"},"x":56,"y":78,"w":39,"h":12}}}

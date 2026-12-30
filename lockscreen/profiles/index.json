@@ -1,0 +1,4 @@
+{
+  "minimal": {"normal":"today", "night":"quiet", "charging":"dock"},
+  "dragon": {"normal":"companion", "night":"dawn", "charging":"power"}
+}

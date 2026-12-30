@@ -1,0 +1,8 @@
+{
+  "glance": ["clock", "date", "weather"],
+  "companion": ["clock", "dragon", "status", "progress", "weather"],
+  "embers": ["ember", "alarm"],
+  "quiet": ["ember"],
+  "dock": ["edge", "divider", "charge"],
+  "power": ["clock", "battery", "progress"]
+}

@@ -1,0 +1,14 @@
+{
+  "clock": "clock:56:FFFFFF:always:center",
+  "ember": "clock:32:AA4444:always:center",
+  "edge": "clock:48:95CCFF:always:left",
+  "date": "date:16:CCCCCC:always:center",
+  "dragon": "mascot:42:95CCFF:always:center",
+  "status": "status:16:FFFFFF:active:center",
+  "progress": "progress:12:95CCFF:active:center",
+  "battery": "battery:18:CCCCCC:always:center",
+  "alarm": "alarm:14:AA4444:always:center",
+  "weather": "weather:16:CCCCCC:idle:center",
+  "divider": "line:10:95CCFF:always:left",
+  "charge": "battery:18:95CCFF:charging:left"
+}

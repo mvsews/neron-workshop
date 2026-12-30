@@ -29,6 +29,6 @@ Falta algum recurso? [Pesquise as solicitações existentes](https://github.com/
 
 ## Agentes e materiais
 
-O formato 2 aceita widgets de texto, uma bola e uma cesta. As predefinições não executam código nem herdam permissões do agente. Consulte o [protocolo do neron-agent](../AGENT.md) (em inglês). A publicação em nome dos usuários não é automática.
+O formato 2 aceita widgets de texto, uma bola e uma cesta. As predefinições não executam código nem herdam permissões do agente. Consulte o [protocolo do neron-agent](../AGENT.md) (em inglês). O sistema envia automaticamente modelos anônimos compatíveis para análise.
 
 Modelos de mascotes, widgets executáveis e materiais licenciados da MVSE não fazem parte do formato 2. O fato de o repositório ser público não dá permissão para reutilizar materiais de terceiros.

@@ -29,6 +29,6 @@ Dir fehlt eine Funktion? [Durchsuche die vorhandenen Issues](https://github.com/
 
 ## Agenten und Inhalte
 
-Format 2 unterstützt Text-Widgets, einen Ball und einen Korb. Vorlagen können keinen Code ausführen und übernehmen keine Berechtigungen des Agenten. Siehe [neron-agent-Protokoll](../AGENT.md) (auf Englisch). Eine automatische Veröffentlichung im Namen der Nutzer ist nicht aktiviert.
+Format 2 unterstützt Text-Widgets, einen Ball und einen Korb. Vorlagen können keinen Code ausführen und übernehmen keine Berechtigungen des Agenten. Siehe [neron-agent-Protokoll](../AGENT.md) (auf Englisch). Der Host schlägt geeignete anonymisierte Vorlagen automatisch zur Prüfung vor.
 
 Maskottchenmodelle, ausführbare Widgets und lizenzierte MVSE-Inhalte gehören nicht zu Format 2. Ein öffentliches Repository erteilt keine Erlaubnis zur Weiterverwendung fremder Inhalte.

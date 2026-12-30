@@ -29,6 +29,6 @@ Para conservar tu configuración, vuelve a la biblioteca **mientras el escenario
 
 ## Agentes y recursos
 
-El formato 2 admite widgets de texto, un balón y una canasta. Los preajustes no ejecutan código ni heredan permisos del agente. Consulta el [protocolo de neron-agent](../AGENT.md) (en inglés). La publicación en nombre de los usuarios no es automática.
+El formato 2 admite widgets de texto, un balón y una canasta. Los preajustes no ejecutan código ni heredan permisos del agente. Consulta el [protocolo de neron-agent](../AGENT.md) (en inglés). El sistema propone automáticamente las plantillas anónimas compatibles para su revisión.
 
 El formato 2 no incluye modelos de mascotas, widgets ejecutables ni recursos de MVSE sujetos a licencia. Que el repositorio sea público no otorga permiso para reutilizar recursos de terceros.

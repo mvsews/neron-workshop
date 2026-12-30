@@ -37,6 +37,6 @@ Missing a feature? [Search issues](https://github.com/mvsews/neron-workshop/issu
 
 ## Agents and assets
 
-Format 2 supports text widgets, a ball and a hoop. Presets cannot run code or inherit agent permissions. See the [neron-agent protocol](AGENT.md). Publication on users’ behalf is not automatic.
+Format 2 supports text widgets, a ball and a hoop. Presets cannot run code or inherit agent permissions. See the [neron-agent protocol](AGENT.md). The host automatically proposes eligible anonymous templates for review.
 
 Mascot models, executable widgets and licensed MVSE assets are outside format 2. A public repository does not grant permission to reuse third-party assets.

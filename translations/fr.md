@@ -29,6 +29,6 @@ Il vous manque une fonctionnalité ? [Consultez les demandes existantes](https:/
 
 ## Agents et ressources
 
-Le format 2 prend en charge les widgets de texte, un ballon et un panier. Les préréglages ne peuvent ni exécuter de code ni hériter des autorisations de l’agent. Consultez le [protocole neron-agent](../AGENT.md) (en anglais). La publication au nom des utilisateurs n’est pas automatique.
+Le format 2 prend en charge les widgets de texte, un ballon et un panier. Les préréglages ne peuvent ni exécuter de code ni hériter des autorisations de l’agent. Consultez le [protocole neron-agent](../AGENT.md) (en anglais). Le système propose automatiquement les modèles anonymisés compatibles pour examen.
 
 Les modèles de mascottes, les widgets exécutables et les ressources MVSE sous licence ne font pas partie du format 2. Le caractère public du dépôt ne confère aucun droit de réutilisation des ressources de tiers.

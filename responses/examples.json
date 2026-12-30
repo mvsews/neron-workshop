@@ -1,0 +1,5 @@
+[
+  {"template":"table","columns":["Route","Departure","Platform"],"rows":[["North","08:40",2],["South","09:15",null],["East","10:00",4]]},
+  {"template":"comparison","columns":["Feature","Mini","Plus"],"rows":[["Weight (g)",180,210],["Storage (GB)",128,256],["Finish","Silver","Graphite"]]},
+  {"template":"bars","columns":["Disk","Used (%)"],"rows":[["System",72],["Archive",38],["External",null],["Empty",0]],"percent":true}
+]

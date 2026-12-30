@@ -1,5 +1,7 @@
 # Neron Workshop
 
+[Modelos de respostas · Open WebUI / NeronOS](../responses/README.md) (EN)
+
 [English](../README.md) · [Русский](ru.md) · [Español](es.md) · **Português (Brasil)** · [Français](fr.md) · [Deutsch](de.md) · [简体中文](zh-CN.md) · [日本語](ja.md)
 
 Transforme o Neron Home em uma quadra de basquete, procure estrelas com seu mascote ou conte as repetições do treino. Cada predefinição abre uma cópia temporária de uma área de trabalho com papel de parede e widgets próprios. Ao encerrar o cenário, você volta à sua tela inicial do jeito que a deixou.

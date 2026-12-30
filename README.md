@@ -1,5 +1,7 @@
 # Neron Workshop
 
+**[Chat responses](responses/README.md)** · Reusable tables, comparisons and bar charts for Neron in Open WebUI. Separate from Home presets.
+
 **English** · [Русский](translations/ru.md) · [Español](translations/es.md) · [Português (Brasil)](translations/pt-BR.md) · [Français](translations/fr.md) · [Deutsch](translations/de.md) · [简体中文](translations/zh-CN.md) · [日本語](translations/ja.md)
 
 Turn your Neron Home screen into a basketball court, hunt for stars with your mascot, or set up a workout counter. Each preset opens a temporary copy of a desktop with its own background and widgets. End the scenario and you’re back on your original desktop, just as you left it.

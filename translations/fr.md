@@ -1,5 +1,7 @@
 # Neron Workshop
 
+[Modèles de réponses · Open WebUI / NeronOS](../responses/README.md) (EN)
+
 [English](../README.md) · [Русский](ru.md) · [Español](es.md) · [Português (Brasil)](pt-BR.md) · **Français** · [Deutsch](de.md) · [简体中文](zh-CN.md) · [日本語](ja.md)
 
 Transformez Neron Home en terrain de basket, partez à la chasse aux étoiles avec votre mascotte ou comptez les répétitions de vos exercices. Chaque préréglage ouvre une copie temporaire d’un bureau avec son propre fond d’écran et ses widgets. Une fois le scénario terminé, vous retrouvez votre bureau tel que vous l’aviez laissé.

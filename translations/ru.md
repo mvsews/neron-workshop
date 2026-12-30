@@ -1,6 +1,6 @@
 # Neron Workshop
 
-**[Ответы в чате](../responses/README.ru.md)** · Таблицы, сравнения и диаграммы для Нерона в Open WebUI. Это отдельный каталог, не пресеты Home.
+**[Ответы в чате](../responses/README.ru.md)** · 14 шаблонов для Open WebUI и NeronOS, включая диаграммы, чек-листы, калькуляторы и составные отчёты. Это отдельный каталог, не пресеты Home.
 
 [English](../README.md) · **Русский** · [Español](es.md) · [Português (Brasil)](pt-BR.md) · [Français](fr.md) · [Deutsch](de.md) · [简体中文](zh-CN.md) · [日本語](ja.md)
 

@@ -1,5 +1,20 @@
 [
   {"template":"table","columns":["Route","Departure","Platform"],"rows":[["North","08:40",2],["South","09:15",null],["East","10:00",4]]},
   {"template":"comparison","columns":["Feature","Mini","Plus"],"rows":[["Weight (g)",180,210],["Storage (GB)",128,256],["Finish","Silver","Graphite"]]},
-  {"template":"bars","columns":["Disk","Used (%)"],"rows":[["System",72],["Archive",38],["External",null],["Empty",0]],"percent":true}
+  {"template":"bars","columns":["Disk","Used (%)"],"rows":[["System",72],["Archive",38],["External",null],["Empty",0]],"percent":true},
+  {"template":"metrics","columns":["Metric","Today","Change"],"rows":[["Distance","8 km","+2 km"],["Time","54 min","−3 min"]]},
+  {"template":"dashboard","columns":["Resource","Available","Free (%)"],"rows":[["Storage","64 GB",50],["Memory","3 GB",25]]},
+  {"template":"line_chart","columns":["Hour","Temperature (°C)"],"rows":[[1,-2],[3,1],[4,null],[6,4],[12,3]]},
+  {"template":"donut","columns":["Category","GB"],"rows":[["Apps",18],["Photos",30],["Other",12]]},
+  {"template":"timeline","columns":["Time","Event"],"rows":[["09:00","Check in"],["10:30","Workshop begins"]]},
+  {"template":"checklist","columns":["Packing","Done"],"rows":[["Tickets",1],["Charger",0]]},
+  {"template":"steps","columns":["Step","Details"],"rows":[["Open settings","Choose Display."],["Choose a theme","Select Light or Dark."]]},
+  {"template":"progress","columns":["Stage","Complete (%)"],"rows":[["Design",100],["Review",65],["Release",0]]},
+  {"template":"calculator","columns":["Inputs","Total (USD)"],"operation":"multiply","rows":[["Unit price",12.5],["Quantity",4]]},
+  {"template":"report","columns":["Section","Summary"],"rows":[["Findings","Most storage is used by photos."],["Next steps","Review duplicate photos before deleting anything."]]},
+  {"template":"composite","sections":[
+    {"title":"Device overview","template":"metrics","columns":["Measure","Value"],"rows":[["Battery","75%"],["Free","64 GB"]]},
+    {"title":"Storage","template":"donut","columns":["Category","GB"],"rows":[["Used",64],["Free",64]]},
+    {"title":"Review","template":"checklist","columns":["Task","Done"],"rows":[["Check backups",0],["Review unused apps",0]]}
+  ]}
 ]

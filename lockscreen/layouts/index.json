@@ -1,0 +1,8 @@
+{
+  "today": ["clock", "date", "weather"],
+  "companion": ["clock", "dragon", "status", "progress", "weather"],
+  "dawn": ["moon", "alarm"],
+  "quiet": ["moon"],
+  "dock": ["edge", "divider", "charge"],
+  "power": ["clock", "battery", "progress"]
+}

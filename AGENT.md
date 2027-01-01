@@ -33,3 +33,5 @@ After approval, the adapter checks for an existing issue before creating one. Th
 | `published` or `existing` with a URL | Share the link and say whether the issue was created or already existed. |
 | `blocked` or `unavailable` | Publication was not confirmed. Do not claim success. |
 | `unknown` | Check GitHub manually before taking further action. Do not automatically retry. |
+
+For coordinated Home + awake lock screen + AOD, follow [Themes](themes/AGENT.md) before any write. These are not temporary Home presets.

@@ -40,3 +40,5 @@ Missing a feature? [Search issues](https://github.com/mvsews/neron-workshop/issu
 Format 2 supports text widgets, a ball and a hoop. Presets cannot run code or inherit agent permissions. See the [neron-agent protocol](AGENT.md). Publication on users’ behalf is not automatic.
 
 Mascot models, executable widgets and licensed MVSE assets are outside format 2. A public repository does not grant permission to reuse third-party assets.
+
+**[Complete themes](themes/AGENT.md)** · Twilight, Aurora, Midnight and Rose Dawn pair a permanent Home desktop with separate awake lock screen and always-on profiles. [Recipes](themes/index.json).

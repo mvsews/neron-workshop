@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "themes": {
+    "twilight": {
+      "title": "Сумерки",
+      "description": "Сиреневые часы по центру, дата и заряд. Ночью остаётся только время.",
+      "home": {"sky":"twilight", "layers":{
+        "calendar":{"text":"{day}","sources":{"day":"date"},"x":20,"y":16,"w":60,"h":10},
+        "charge":{"text":"⚡ {level}%","sources":{"level":"battery"},"x":30,"y":78,"w":40,"h":11}
+      }},
+      "lockscreen": {
+        "normal":"clock:62:BB99FF:always:center;date:18:FFFFFF:always:center;battery:16:CCCCCC:always:center",
+        "night":"clock:44:BB99FF:always:center",
+        "charging":"clock:52:BB99FF:always:center;battery:22:FFFFFF:always:center;progress:12:BB99FF:charging:center"
+      },
+      "aod": {
+        "normal":"clock:42:BB99FF:always:center;date:14:CCCCCC:always:center",
+        "night":"clock:28:BB99FF:always:center",
+        "charging":"clock:36:BB99FF:always:center;battery:16:CCCCCC:always:center"
+      }
+    },
+    "aurora": {
+      "title": "Северное сияние",
+      "description": "Мятные и голубые акценты, часы слева, погода и заряд. При зарядке — прогресс активной задачи, если он доступен.",
+      "home": {"sky":"aurora", "layers":{
+        "weather":{"text":"{temp} °C","sources":{"temp":"weatherC"},"x":5,"y":76,"w":42,"h":12},
+        "charge":{"text":"⚡ {level}%","sources":{"level":"battery"},"x":53,"y":76,"w":42,"h":12}
+      }},
+      "lockscreen": {
+        "normal":"clock:56:88CC99:always:left;weather:19:95CCFF:always:left;battery:16:CCCCCC:always:left",
+        "night":"clock:42:95CCFF:always:left;alarm:15:CCCCCC:always:left",
+        "charging":"clock:50:88CC99:always:left;progress:14:95CCFF:charging:left;battery:20:88CC99:always:left"
+      },
+      "aod": {
+        "normal":"clock:40:88CC99:always:left;weather:15:95CCFF:always:left",
+        "night":"clock:30:95CCFF:always:left",
+        "charging":"clock:34:88CC99:always:left;progress:12:95CCFF:charging:left;battery:15:88CC99:always:left"
+      }
+    },
+    "midnight": {
+      "title": "Полночь",
+      "description": "Тёмный стол с одной датой. Монохромные часы справа, без дополнительных строк до подключения зарядки.",
+      "home": {"sky":"night", "layers":{
+        "calendar":{"text":"{day}","sources":{"day":"date"},"x":42,"y":79,"w":54,"h":10}
+      }},
+      "lockscreen": {
+        "normal":"clock:68:FFFFFF:always:right",
+        "night":"clock:40:CCCCCC:always:right",
+        "charging":"clock:54:FFFFFF:always:right;battery:18:CCCCCC:charging:right"
+      },
+      "aod": {
+        "normal":"clock:38:CCCCCC:always:right",
+        "night":"clock:26:777777:always:right",
+        "charging":"clock:32:CCCCCC:always:right;battery:14:CCCCCC:charging:right"
+      }
+    },
+    "rose": {
+      "title": "Розовый рассвет",
+      "description": "Розовое небо, тёплые часы, маскот и ближайший будильник. Ночью без персонажа.",
+      "home": {"sky":"rose", "layers":{
+        "calendar":{"text":"✦ {day} ✦","sources":{"day":"date"},"x":12,"y":74,"w":76,"h":10},
+        "charge":{"text":"{level}%","sources":{"level":"battery"},"x":33,"y":85,"w":34,"h":9}
+      }},
+      "lockscreen": {
+        "normal":"clock:52:FFCC88:always:center;mascot:26:BB99FF:always:center;alarm:16:FFFFFF:always:center",
+        "night":"clock:40:FFCC88:always:center;alarm:15:CCCCCC:always:center",
+        "charging":"clock:48:FFCC88:always:center;mascot:24:BB99FF:always:center;battery:18:FFCC88:always:center"
+      },
+      "aod": {
+        "normal":"clock:38:FFCC88:always:center;mascot:20:BB99FF:always:center;alarm:14:CCCCCC:always:center",
+        "night":"clock:28:FFCC88:always:center;alarm:12:CCCCCC:always:center",
+        "charging":"clock:32:FFCC88:always:center;battery:16:FFCC88:always:center"
+      }
+    }
+  }
+}

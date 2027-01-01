@@ -1,5 +1,7 @@
 # Neron Workshop
 
+[Antwortvorlagen · Open WebUI / NeronOS](../responses/README.md) (EN)
+
 [English](../README.md) · [Русский](ru.md) · [Español](es.md) · [Português (Brasil)](pt-BR.md) · [Français](fr.md) · **Deutsch** · [简体中文](zh-CN.md) · [日本語](ja.md)
 
 Verwandle Neron Home in ein Basketballfeld, geh mit deinem Maskottchen auf Sternenjagd oder zähle beim Training deine Wiederholungen. Jede Vorlage öffnet eine temporäre Kopie einer Startseite mit eigenem Hintergrund und eigenen Widgets. Wenn du das Szenario beendest, findest du deine ursprüngliche Startseite unverändert vor.

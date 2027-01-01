@@ -2,6 +2,8 @@
 
 For Always-On Display use the separate [Ambient protocol](aod/AGENT.md), never Home HTML.
 
+For **chat responses**, see [Workshop v1](responses/README.md). Use `html_preview` with `workshop`, not phone tools.
+
 **English** · [Русский](translations/AGENT.ru.md) · [Neron Workshop](README.md)
 
 For the awake lock screen use the [Keyguard protocol](lockscreen/AGENT.md), separate from Home and AOD.

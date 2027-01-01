@@ -2,6 +2,8 @@
 
 Для экрана ожидания см. [протокол Ambient](../aod/AGENT.ru.md). HTML рабочего стола на AOD не переносится.
 
+Для **ответов в чате** см. [Workshop v1](../responses/README.ru.md). Используй `html_preview` с полем `workshop`, не инструменты телефона.
+
 [English](../AGENT.md) · **Русский** · [Neron Workshop](ru.md)
 
 Для активной блокировки см. [протокол Keyguard](../lockscreen/AGENT.ru.md). Он не меняет AOD и Home.

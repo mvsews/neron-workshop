@@ -1,5 +1,7 @@
 # Neron Workshop
 
+[Plantillas de respuestas · Open WebUI / NeronOS](../responses/README.md) (EN)
+
 [English](../README.md) · [Русский](ru.md) · **Español** · [Português (Brasil)](pt-BR.md) · [Français](fr.md) · [Deutsch](de.md) · [简体中文](zh-CN.md) · [日本語](ja.md)
 
 Convierte Neron Home en una cancha de baloncesto, busca estrellas con tu mascota o cuenta las repeticiones de tu entrenamiento. Cada preajuste abre una copia temporal de un escritorio con su propio fondo y sus widgets. Al terminar el escenario, vuelves a tu escritorio tal y como lo dejaste.

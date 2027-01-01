@@ -1,5 +1,7 @@
 # Neron Workshop
 
+[回答テンプレート · Open WebUI / NeronOS](../responses/README.md) (EN)
+
 [English](../README.md) · [Русский](ru.md) · [Español](es.md) · [Português (Brasil)](pt-BR.md) · [Français](fr.md) · [Deutsch](de.md) · [简体中文](zh-CN.md) · **日本語**
 
 Neron Home をバスケットコートに変えたり、マスコットと一緒に星を集めたり、トレーニングの回数を記録したりできます。プリセットを起動すると、専用の背景とウィジェットを備えたホーム画面のコピーが一時的に開きます。シナリオを終了すれば、元のホーム画面にそのまま戻れます。

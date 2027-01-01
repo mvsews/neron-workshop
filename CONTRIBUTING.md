@@ -1,5 +1,7 @@
 # Contribute a Home preset
 
+For chat templates follow [Workshop responses](responses/README.md#verification-and-compatibility) instead. Do not edit Home catalogs.
+
 **English** · [Русский](translations/CONTRIBUTING.ru.md) · [Neron Workshop](README.md)
 
 Copy an example from [presets](presets/) into `presets/<id>.json`. Keep published IDs intact. Run `node catalog-v2.mjs` once after editing the sources. Include the generated [index and pages](catalog/v2/) in the same PR. Leave `catalog.json` unchanged for older phones. If another submission lands first, regenerate from the updated `main` with your source changes, not your old generated pages.

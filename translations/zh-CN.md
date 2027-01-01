@@ -1,5 +1,7 @@
 # Neron Workshop
 
+[回复模板 · Open WebUI / NeronOS](../responses/README.md) (EN)
+
 [English](../README.md) · [Русский](ru.md) · [Español](es.md) · [Português (Brasil)](pt-BR.md) · [Français](fr.md) · [Deutsch](de.md) · **简体中文** · [日本語](ja.md)
 
 把 Neron Home 变成篮球场，和吉祥物一起收集星星，或在锻炼时记录动作次数。每个预设都会打开一个临时桌面副本，拥有独立的背景和小组件。结束场景后，你就能回到原来的桌面，布局和内容都保持不变。
